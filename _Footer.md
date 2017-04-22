@@ -1,1 +1,1 @@
-(c) Survey™ Project 2015 - community for building & sharing free software to collect data online at http://www.surveyproject.org
+(c) Survey™ Project 2017 - Platform for developing & sharing free software to collect data online at http://www.surveyproject.org
