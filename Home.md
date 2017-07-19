@@ -1,17 +1,22 @@
-Welcome to the surveyproject_main_public wiki of Survey™ Project!
+**Welcome to the surveyproject_main_public wiki of Survey™ Project**
 
-This is where information will be shared on the status of development and releases of new SP™ versions.
-
-![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)
-
-**Update 2017/04/22**  
+This is where information will be shared periodically on the status of development and releases of new SP™ versions.  
+The latest news on SP™ can be found at [http://www.surveyproject.org](http://www.surveyproject.org).  
   
-Current test and development status of SP v. 2.4 Beta: "in progress and almost there (hopefully)".
+  
+![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)  
 
-In between changes have been uploaded periodically to the SP24_dev branch. One or two (major) updates are expected before declaring SP v. 2.4 a stable version and turning SP24_Dev into the main (master) branch of the project.
+**Update 2017/07/19**  
+  
+The installation package for the stable release SP v.2.4 has been published and is available for download at this site.
 
-There is no fixed due date but expectations are high to get it finished in a few weeks (at most).
-
+New documentation has been created and is added to the SP v.2.4 downloads section:  
+a- Installation Guide for Administrators  
+b- Quick Start Guide for End Users to create and publish surveys  
+  
+o Development of SP v. 2.5 has started and the first updates have been commited to the new SP_25_dev branch.  
+o The SP_24_dev branch has been turned into the main branche to create/ copy new repositories.  
+  
 More news at [http://www.surveyproject.org](http://www.surveyproject.org)
 
  
