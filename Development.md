@@ -1,3 +1,15 @@
+**Update**  
+[2017-07-27]  
+A new Developers Guide is on its way and will become available at   
+http://www.surveyproject.org/Support/Helpfiles/GuidesManuals/tabid/300/Default.aspx
+
+Expected publication within one week.
+
+
+***
+
+
+
 Brief instructions on how to install the SP™ Web Application Project (WAP): 
 
 **Survey v. 2.* Web Application Project**
