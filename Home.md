@@ -1,8 +1,8 @@
-**Welcome to the Wiki of the *surveyproject_main_public* repository of Survey™ Project**
-
-This is where information will be shared periodically on the status of development and releases of new SP™ versions.  
-The latest news on SP™ can be found at [http://www.surveyproject.org](http://www.surveyproject.org).  
+**Welcome to the Wiki of the *surveyproject* repository of Survey™ Project**
   
+This is where information is shared periodically on the status of development and releases of new SP™ versions.  
+The latest news on SP™ can be found at [http://www.surveyproject.org](http://www.surveyproject.org).  
+&nbsp;  
   
 ![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)  
 
