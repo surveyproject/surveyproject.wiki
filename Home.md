@@ -6,19 +6,22 @@ The latest news on SP™ can be found at [http://www.surveyproject.org](http://w
   
 ![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)  
 
-**Update 2017/09/21**  
+**Update 2017/10/02**  
+
+Latest project development changes for SP v. 2.5 committed to the sp_25_dev branch.
   
 The installation package for the stable release SP v.2.4 has been published and is available for download at this site. A Digital Object Identifiers (DOI) version of the 2.4 release has been added to make the Survey™ Project repository "citable" for academic reference and metrics systems. 
 
 New documentation has been created and is added to the SP v.2.4 downloads section:  
 a- Installation Guide for Administrators  
 b- Quick Start Guide for End Users to create and publish surveys  
-c- Developers Guide for Programmers/ Developers
-d- Solution Architecture & Model [2017/09/21]
+c- Developers Guide for Programmers/ Developers  
+d- Solution Architecture & Model [2017/09/21]  
+e- Integration of Surveyform v.2.5 into an MVC application [2017/09/27]
   
-o Project development of SP v. 2.5 has started and the first updates have been commited to the new SP_25_dev branch.  
+o Project development of SP v. 2.5 has started. Updates will be committed to the new SP_25_dev branch.  
 o The SP_24_dev branch has been turned into the main branch to create/ copy new repositories (forks).  
-o A special branch [sp_25_pr] is available against which Pull Request from all Contributors can be made
+o A special branch [sp_25_pr] is available against which Pull Request from all Contributors can be made.
   
 More news at [http://www.surveyproject.org](http://www.surveyproject.org)
 
