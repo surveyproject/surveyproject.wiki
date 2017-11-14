@@ -2,12 +2,16 @@
 
 - [Survey™ Project Community](http://www.surveyproject.org)
 - [Survey™ Project Business Services](http://www.surveyproject.biz)
-- [Survey™ Project Development](https://github.com/surveyproject)
-- [Survey™ Project Release Downloads](http://survey.codeplex.com/releases)
+- [Survey™ Project Development & Releases](https://github.com/surveyproject)
+- [Survey™ Project Technical Documentation](https://surveyproject.github.io/spdocs)
+- [Survey™ Project Test and Demo](http://www.surveyproject.net)
+
+- [Survey™ Project Codeplex Archives](http://survey.codeplex.com)
 - [Survey™ Project YouTube Channel](http://www.youtube.com/TheSurveyProject)
 - [Survey Project Facebook](http://www.facebook.com/surveyproject)
 - [Survey Project Twitter](http://www.twitter.com/surveyprojects)
 - [Survey Project LinkedIn](http://t.co/ciC3YNV)
+- [Survey Project Pinterest](https://www.pinterest.com/surveyproject/)
 
 **Questions & Contact**
 
