@@ -6,9 +6,13 @@ The latest news on SP™ can be found at [http://www.surveyproject.org](http://w
   
 ![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)  
 
-**Update 2017/10/02**  
+**Update 2017/11/14**  
 
-Latest project development changes for SP v. 2.5 committed to the sp_25_dev branch.
+A new [SP™ Github repository and website](https://surveyproject.github.io/spdocs) have been added to publish the technical documentation on the source code (objects, namespaces, classes) as created automatically by DocFx. A work in progress...
+
+***
+
+Latest project development changes for SP v. 2.5 have been committed to the sp_25_dev branch.
   
 The installation package for the stable release SP v.2.4 has been published and is available for download at this site. A Digital Object Identifiers (DOI) version of the 2.4 release has been added to make the Survey™ Project repository "citable" for academic reference and metrics systems. 
 
@@ -24,7 +28,3 @@ o The SP_24_dev branch has been turned into the main branch to create/ copy new 
 o A special branch [sp_25_pr] is available against which Pull Request from all Contributors can be made.
   
 More news at [http://www.surveyproject.org](http://www.surveyproject.org)
-
- 
-  
-  
