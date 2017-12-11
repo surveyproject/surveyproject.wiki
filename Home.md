@@ -6,8 +6,14 @@ The latest news on SP™ can be found at [http://www.surveyproject.org](http://w
   
 ![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)  
 
-**Update 2017/11/14**  
+**Update 2017/12/11**  
 
+Latest project development changes for SP 2.5 - 2017/12/11 have been committed to the SP_25_DEV branche.
+See SP25_Features&Fixes_v1_20170518.doc  in SurveyWAP/_Instructions directory for a list of changes.
+
+Commit includes new DocFX.SurveyProject project as part of the SP Solution.
+
+**Update 2017/11/10**  
 A new [SP™ Github repository and website](https://surveyproject.github.io/spdocs) have been added to publish the technical documentation on the source code (objects, namespaces, classes) as created automatically by DocFx. A work in progress...
 
 ***
