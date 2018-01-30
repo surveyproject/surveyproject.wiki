@@ -4,7 +4,12 @@ This is where information is shared periodically on the status of development an
 The latest news on SP™ can be found at [http://www.surveyproject.org](http://www.surveyproject.org).  
 &nbsp;  
   
-![Survey Project Logo](http://download-codeplex.sec.s-msft.com/Download?ProjectName=survey&DownloadId=838352&Build=20983)  
+![Survey Project Logo](http://www.surveyproject.org/Portals/1/SpLogo.png)  
+
+**Update 2018/01/30**  
+Latest project development changes for SP 2.5 [2018/01/30] have been committed to the SP_25_DEV branche. See the Github Projects Development for an overview of all committed items.
+
+[36] Items ready for testing (Alpha).
 
 **Update 2017/12/11**  
 
