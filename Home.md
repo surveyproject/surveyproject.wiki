@@ -1,6 +1,6 @@
 **Welcome to the Wiki of the *surveyproject* repository of Survey™ Project**
   
-This is where information is shared periodically on the status of development and releases of new SP™ versions.  
+This is where information is shared periodically on the status of development and releases of new SP™ versions.
 The latest news on SP™ can be found at [http://www.surveyproject.org](http://www.surveyproject.org).  
 &nbsp;  
   
