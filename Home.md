@@ -6,6 +6,9 @@ The latest news on SP™ can be found at [http://www.surveyproject.org](http://w
   
 ![Survey Project Logo](http://www.surveyproject.org/Portals/1/SpLogo.png)  
 
+**Update 2018/02/19**  
+Temporary PROMOTION started. Get your fully featured installation of SP™ on a free hosting account. Complete ownership. No charges. Sign up at [http://www.surveyproject.org](http://bit.ly/2Htkood). 
+
 **Update 2018/01/30**  
 Latest project development changes for SP 2.5 [2018/01/30] have been committed to the SP_25_DEV branche. See the Github Projects Development for an overview of all committed items.
 
