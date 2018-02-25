@@ -1,11 +1,12 @@
 **Welcome to the Wiki of the *surveyproject* repository of Survey™ Project**
   
+![Survey Project Logo](http://www.surveyproject.org/Portals/1/SpLogo.png)  
+  
 This is where information is shared periodically on the status of development and releases of new SP™ versions.
 The latest news on SP™ can be found at [http://www.surveyproject.org](http://www.surveyproject.org).  
-&nbsp;  
-  
-![Survey Project Logo](http://www.surveyproject.org/Portals/1/SpLogo.png)  
 
+[![Watch SP on YouTube](https://img.youtube.com/vi/EVLsdsAN5L4/0.jpg)](https://www.youtube.com/watch?v=EVLsdsAN5L4)
+  
 **Update 2018/02/19**  
 Temporary PROMOTION started. Get your fully featured installation of SP™ on a free hosting account. Complete ownership. No charges. Sign up at [http://www.surveyproject.org](http://bit.ly/2Htkood). 
 
