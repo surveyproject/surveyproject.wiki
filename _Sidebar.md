@@ -1,7 +1,6 @@
 **Survey™ Project sites**
 
 - [Survey™ Project Community](http://www.surveyproject.org)
-- [Survey™ Project Business Services](http://www.surveyproject.biz)
 - [Survey™ Project Development & Releases](https://github.com/surveyproject)
 - [Survey™ Project Technical Documentation](https://surveyproject.github.io/spdocs)
 - [Survey™ Project Test and Demo](http://www.surveyproject.net)
